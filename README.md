@@ -40,7 +40,7 @@ Polling is also being used for the highscore and timer it is directly linked to 
 
 For the state i was not able to make enums cause of time but for now i have 2 state where player has ammo and can shoot and when player runs out he has to wait 1 sec for the ammo to get reset and start firing again. so survival and attack state.
 <img width="577" height="470" alt="image" src="https://github.com/user-attachments/assets/c28876fc-7424-4ae0-be22-8dee0a7eab78" />
-Enemies also has  state when they die for few sec they stop change color and act like they are going up in the sky.
+Enemies also has  state when they die for few sec they stop change color and act like they are going up in the sky. so they have attacking while pushing forward and dying.
 
 For dirty flab i am using it many places here is one example
 <img width="664" height="224" alt="image" src="https://github.com/user-attachments/assets/f20b501a-90d4-4cfe-a330-ef39f9e2beac" />
